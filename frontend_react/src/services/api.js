@@ -16,11 +16,19 @@ export const registrarEstudiante = (nombre, nota) =>
     body: JSON.stringify({ nombre, nota: parseFloat(nota) }),
   })
 
-export const obtenerTodos = () => request('/estudiantes')
-
-export const obtenerAprobados = () => request('/estudiantes/aprobados')
-
-export const obtenerStats = () => request('/estudiantes/stats')
-
-export const buscarEstudiante = (nombre) =>
+export const obtenerTodos      = () => request('/estudiantes')
+export const obtenerAprobados  = () => request('/estudiantes/aprobados')
+export const obtenerReprobados = () => request('/estudiantes/reprobados')
+export const obtenerDestacados = () => request('/estudiantes/destacados')
+export const obtenerStats      = () => request('/estudiantes/stats')
+export const buscarEstudiante  = (nombre) =>
   request(`/estudiantes/buscar?nombre=${encodeURIComponent(nombre)}`)
+
+// --- Notas por estudiante ---
+export const obtenerNotasEstudiante  = (id) => request(`/estudiantes/${id}/notas`)
+export const agregarNotaEstudiante   = (id, nota) =>
+  request(`/estudiantes/${id}/notas`, {
+    method: 'POST',
+    body: JSON.stringify({ nota: parseFloat(nota) }),
+  })
+export const calcularPromedioEstudiante = (id) => request(`/estudiantes/${id}/promedio`)
