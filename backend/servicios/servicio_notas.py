@@ -7,9 +7,9 @@
 from typing import List, Optional
 from backend.modelos.estudiante import IEstudiante
 from backend.repositorios.repositorio_estudiantes import IRepositorioEstudiantes
-from patrones.estructurales.facade import IFacadeNotas
-from patrones.creacionales.factory import get_creator
-from patrones.comportamiento.strategy import (
+from backend.core.facade import IFacadeNotas
+from backend.core.factory import get_creator
+from backend.core.strategy import (
     ContextoBusqueda,
     EstrategiaBusquedaPorNombre,
     EstrategiaAprobados,
