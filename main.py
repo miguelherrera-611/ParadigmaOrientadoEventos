@@ -1,7 +1,7 @@
 import sys
 import os
 
-# Necesario para que PyCharm resuelva los módulos desde la raíz
+# Necesario para que PyCharm resuelva los módulos desde la  raíz
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from backend.repositorios.repositorio_estudiantes import RepositorioEstudiantes
