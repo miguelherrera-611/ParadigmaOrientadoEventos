@@ -1,0 +1,38 @@
+# ─── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+.env
+
+# ─── Node / React ─────────────────────────────────────────────
+frontend_react/node_modules/
+frontend_react/dist/
+frontend_react/.env
+frontend_react/.env.local
+frontend_react/.env.*.local
+
+# ─── IDEs ─────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+
+# ─── Sistema operativo ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs y temporales ────────────────────────────────────────
+*.log
+*.tmp
+*.bak
